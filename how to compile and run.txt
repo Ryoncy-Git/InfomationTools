@@ -1,0 +1,9 @@
+$ dotnet --version
+
+でなんか数字が出てくることを確認してから
+
+csprojファイルがあるディレクトリで
+
+$ dotnet run
+
+で実行可能

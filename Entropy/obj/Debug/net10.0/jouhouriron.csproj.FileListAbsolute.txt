@@ -1,0 +1,14 @@
+D:\Element\programing\other\jouhouriron\bin\Debug\net10.0\jouhouriron.exe
+D:\Element\programing\other\jouhouriron\bin\Debug\net10.0\jouhouriron.deps.json
+D:\Element\programing\other\jouhouriron\bin\Debug\net10.0\jouhouriron.runtimeconfig.json
+D:\Element\programing\other\jouhouriron\bin\Debug\net10.0\jouhouriron.dll
+D:\Element\programing\other\jouhouriron\bin\Debug\net10.0\jouhouriron.pdb
+D:\Element\programing\other\jouhouriron\obj\Debug\net10.0\jouhouriron.GeneratedMSBuildEditorConfig.editorconfig
+D:\Element\programing\other\jouhouriron\obj\Debug\net10.0\jouhouriron.AssemblyInfoInputs.cache
+D:\Element\programing\other\jouhouriron\obj\Debug\net10.0\jouhouriron.AssemblyInfo.cs
+D:\Element\programing\other\jouhouriron\obj\Debug\net10.0\jouhouriron.csproj.CoreCompileInputs.cache
+D:\Element\programing\other\jouhouriron\obj\Debug\net10.0\jouhouriron.dll
+D:\Element\programing\other\jouhouriron\obj\Debug\net10.0\refint\jouhouriron.dll
+D:\Element\programing\other\jouhouriron\obj\Debug\net10.0\jouhouriron.pdb
+D:\Element\programing\other\jouhouriron\obj\Debug\net10.0\jouhouriron.genruntimeconfig.cache
+D:\Element\programing\other\jouhouriron\obj\Debug\net10.0\ref\jouhouriron.dll

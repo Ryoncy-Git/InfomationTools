@@ -1,7 +1,7 @@
 using System;
 using System.Collections;
 
-namespace RyoncyTools
+namespace RyoncyTools.Infomation
 {
     static class EntropyCalculate
     {

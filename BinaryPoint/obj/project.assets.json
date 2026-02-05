@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Element\\programing\\other\\jouhouriron\\BinaryPoint\\BinaryPoint.csproj",
+      "projectUniqueName": "D:\\Element\\programing\\other\\InfomationTools\\BinaryPoint\\BinaryPoint.csproj",
       "projectName": "BinaryPoint",
-      "projectPath": "D:\\Element\\programing\\other\\jouhouriron\\BinaryPoint\\BinaryPoint.csproj",
+      "projectPath": "D:\\Element\\programing\\other\\InfomationTools\\BinaryPoint\\BinaryPoint.csproj",
       "packagesPath": "C:\\Users\\ryonr\\.nuget\\packages\\",
-      "outputPath": "D:\\Element\\programing\\other\\jouhouriron\\BinaryPoint\\obj\\",
+      "outputPath": "D:\\Element\\programing\\other\\InfomationTools\\BinaryPoint\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

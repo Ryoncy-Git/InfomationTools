@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Element\\programing\\other\\jouhouriron\\Entropy\\Entropy.csproj": {}
+    "D:\\Element\\programing\\other\\InfomationTools\\Entropy\\Entropy.csproj": {}
   },
   "projects": {
-    "D:\\Element\\programing\\other\\jouhouriron\\Entropy\\Entropy.csproj": {
+    "D:\\Element\\programing\\other\\InfomationTools\\Entropy\\Entropy.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Element\\programing\\other\\jouhouriron\\Entropy\\Entropy.csproj",
+        "projectUniqueName": "D:\\Element\\programing\\other\\InfomationTools\\Entropy\\Entropy.csproj",
         "projectName": "Entropy",
-        "projectPath": "D:\\Element\\programing\\other\\jouhouriron\\Entropy\\Entropy.csproj",
+        "projectPath": "D:\\Element\\programing\\other\\InfomationTools\\Entropy\\Entropy.csproj",
         "packagesPath": "C:\\Users\\ryonr\\.nuget\\packages\\",
-        "outputPath": "D:\\Element\\programing\\other\\jouhouriron\\Entropy\\obj\\",
+        "outputPath": "D:\\Element\\programing\\other\\InfomationTools\\Entropy\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

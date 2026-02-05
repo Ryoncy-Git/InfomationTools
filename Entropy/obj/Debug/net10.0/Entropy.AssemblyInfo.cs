@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Entropy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+588a12b5ee7a381856972dbb9362715541c0f7ce")]
 [assembly: System.Reflection.AssemblyProductAttribute("Entropy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Entropy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

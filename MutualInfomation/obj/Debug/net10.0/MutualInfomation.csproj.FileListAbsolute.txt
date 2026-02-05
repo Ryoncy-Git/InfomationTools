@@ -1,0 +1,15 @@
+D:\Element\programing\other\InfomationTools\MutualInfomation\obj\Debug\net10.0\MutualInfomation.GeneratedMSBuildEditorConfig.editorconfig
+D:\Element\programing\other\InfomationTools\MutualInfomation\obj\Debug\net10.0\MutualInfomation.AssemblyInfoInputs.cache
+D:\Element\programing\other\InfomationTools\MutualInfomation\obj\Debug\net10.0\MutualInfomation.AssemblyInfo.cs
+D:\Element\programing\other\InfomationTools\MutualInfomation\obj\Debug\net10.0\MutualInfomation.csproj.CoreCompileInputs.cache
+D:\Element\programing\other\InfomationTools\MutualInfomation\obj\Debug\net10.0\MutualInfomation.sourcelink.json
+D:\Element\programing\other\InfomationTools\MutualInfomation\bin\Debug\net10.0\MutualInfomation.exe
+D:\Element\programing\other\InfomationTools\MutualInfomation\bin\Debug\net10.0\MutualInfomation.deps.json
+D:\Element\programing\other\InfomationTools\MutualInfomation\bin\Debug\net10.0\MutualInfomation.runtimeconfig.json
+D:\Element\programing\other\InfomationTools\MutualInfomation\bin\Debug\net10.0\MutualInfomation.dll
+D:\Element\programing\other\InfomationTools\MutualInfomation\bin\Debug\net10.0\MutualInfomation.pdb
+D:\Element\programing\other\InfomationTools\MutualInfomation\obj\Debug\net10.0\MutualInfomation.dll
+D:\Element\programing\other\InfomationTools\MutualInfomation\obj\Debug\net10.0\refint\MutualInfomation.dll
+D:\Element\programing\other\InfomationTools\MutualInfomation\obj\Debug\net10.0\MutualInfomation.pdb
+D:\Element\programing\other\InfomationTools\MutualInfomation\obj\Debug\net10.0\MutualInfomation.genruntimeconfig.cache
+D:\Element\programing\other\InfomationTools\MutualInfomation\obj\Debug\net10.0\ref\MutualInfomation.dll
